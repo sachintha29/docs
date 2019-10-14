@@ -1,4 +1,5 @@
 .DS_Store
 .idea/
-.vscode/
 .history/
+config.bat
+node_modules
